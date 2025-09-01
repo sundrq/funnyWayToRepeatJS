@@ -7,3 +7,6 @@ let count = firstBatch + secondBatch;
 
 console.log(count);
 
+function increment() {
+    console.log("the btn is clicked")
+}
